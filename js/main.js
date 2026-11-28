@@ -450,8 +450,8 @@ window.matchMedia("(min-width: 801px)").addEventListener("change", event => {
                     <div class="branch-foot">
                         <span class="branch-hours">${ICON.clock}${escapeHtml(soon ? "Opening soon" : branch.hours)}</span>
                         <div class="branch-actions">
-                            <button class="card-open text-link" type="button" data-branch="${index}" aria-haspopup="dialog">View branch ↗</button>
-                            <a class="text-link" href="${escapeHtml(mapsUrl(branch))}" target="_blank" rel="noopener">Get directions ↗</a>
+                            <button class="card-open text-link" type="button" data-branch="${index}" aria-haspopup="dialog">View branch</button>
+                            <a class="text-link" href="${escapeHtml(mapsUrl(branch))}" target="_blank" rel="noopener">Get directions</a>
                         </div>
                     </div>
                 </div>
@@ -566,8 +566,8 @@ window.matchMedia("(min-width: 801px)").addEventListener("change", event => {
                     
 
                     <div class="bd-actions">
-                        <a class="btn" href="${escapeHtml(mapsUrl(branch))}" target="_blank" rel="noopener">Get directions ↗</a>
-                        <button class="btn btn-outline" type="button" data-order-open>Order for delivery ↗</button>
+                        <a class="btn" href="${escapeHtml(mapsUrl(branch))}" target="_blank" rel="noopener">Get directions</a>
+                        <button class="btn btn-outline" type="button" data-order-open>Order for delivery</button>
                     </div>
 
                     <p class="bd-note">Hours and drink availability can change on holidays. Check with the branch for today's details.</p>
