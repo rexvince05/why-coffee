@@ -450,7 +450,7 @@ window.matchMedia("(min-width: 801px)").addEventListener("change", event => {
                     <div class="branch-foot">
                         <span class="branch-hours">${ICON.clock}${escapeHtml(soon ? "Opening soon" : branch.hours)}</span>
                         <div class="branch-actions">
-                            <button class="card-open text-link" type="button" data-branch="${index}" aria-haspopup="dialog">View branch</button>
+                            <button class="card-open tex    t-link" type="button" data-branch="${index}" aria-haspopup="dialog">View branch</button>
                             <a class="text-link" href="${escapeHtml(mapsUrl(branch))}" target="_blank" rel="noopener">Get directions</a>
                         </div>
                     </div>
