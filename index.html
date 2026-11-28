@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Whycoffee | Find Your Why</title>
+<meta name="description" content="Whycoffee: good coffee, slow moments. See the menu, find us, and order for delivery.">
+<meta name="theme-color" content="#f4eee4">
+
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+
+<script>document.documentElement.classList.add("js");</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<div class="topline"></div>
+
+<!-- NAVIGATION -->
+<nav>
+    <a class="logo" href="#home">
+        <img src="images/logo.png" alt="" width="46" height="46">
+        Whycoffee
+    </a>
+
+    <div class="navlinks">
+        <a href="#menu">The Menu</a>
+        <a href="#story">Our Story</a>
+        <a href="#branches">Branches</a>
+        <a href="#visit">Find Us</a>
+    </div>
+
+    <a class="nav-cta is-order" href="#menu" data-order-open>Order now ↗</a>
+
+    <button class="menu-toggle" type="button" id="menu-toggle"
+            aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+        <span></span>
+        <span></span>
+    </button>
+
+    <div class="mobile-menu" id="mobile-menu" hidden>
+        <a href="#menu">The Menu</a>
+        <a href="#story">Our Story</a>
+        <a href="#branches">Branches</a>
+        <a href="#visit">Find Us</a>
+        <a href="#menu" data-order-open>Order now</a>
+    </div>
+</nav>
+
+<main>
+
+<!-- HERO SECTION -->
+<section class="hero" id="home">
+
+    <div class="hero-copy-wrap reveal">
+
+        <div class="eyebrow">
+            A little pause, a better day
+        </div>
+
+        <h1>
+            Find your<br>
+            <em>why.</em>
+        </h1>
+
+        <p class="hero-copy">
+            Good coffee. Slow moments. A place to land
+            between everything. Come as you are,
+            stay for the feeling.
+        </p>
+
+        <div class="hero-actions">
+            <a class="btn" href="#menu" data-order-open>
+                Order now ↗
+            </a>
+
+            <a class="btn btn-outline" href="#branches">
+                Find a branch
+            </a>
+        </div>
+
+    </div>
+
+    <div class="hero-art reveal">
+
+        <div class="sun"></div>
+
+        <div class="hero-photo" id="hero-slides" role="group"
+             aria-roledescription="carousel" aria-label="Photos of our shops">
+            <img
+                class="hero-slide is-active"
+                src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=1100&q=85"
+                alt="Freshly brewed coffee"
+            >
+        </div>
+
+        <div class="stamp">
+            <div>
+                <small>made with</small>
+                purpose
+                <small>and good beans</small>
+            </div>
+        </div>
+
+        <div class="vertical-note">
+            YOUR DAILY RITUAL · EVERY MORNING
+        </div>
+
+    </div>
+
+</section>
+
+<!-- MOVING TEXT -->
+<div class="marquee">
+    <div class="marquee-track">
+
+        <span>Take a moment <b>✳</b></span>
+        <span>Stay for the coffee <b>✳</b></span>
+        <span>Find your why <b>✳</b></span>
+
+        <span>Take a moment <b>✳</b></span>
+        <span>Stay for the coffee <b>✳</b></span>
+        <span>Find your why <b>✳</b></span>
+
+    </div>
+</div>
+
+<!-- MENU SECTION -->
+<section class="menu-section" id="menu">
+
+    <div class="section-head reveal">
+
+        <div>
+            <div class="eyebrow" id="menu-eyebrow">Our best sellers</div>
+
+            <h2>
+                A cup for<br>
+                every kind of day.
+            </h2>
+        </div>
+
+        <p>
+            From your familiar favourites to a new little
+            obsession. Made thoughtfully, served with heart.
+        </p>
+
+    </div>
+
+    <div class="tools" id="menu-tools" hidden>
+
+        <div class="chips" id="menu-chips" role="group" aria-label="Filter the menu"></div>
+
+        <label class="search">
+            <span class="sr-only">Search the menu</span>
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+            <input type="search" id="menu-search" placeholder="Find a drink or flavour" autocomplete="off">
+        </label>
+
+    </div>
+
+    <div class="list-meta">
+
+        <p id="menu-count" aria-live="polite"></p>
+
+        <div class="meta-right">
+
+            <div class="car-ctrl" id="menu-controls">
+                <button class="car-btn" type="button" id="menu-prev" aria-label="Previous drinks">←</button>
+                <button class="car-btn" type="button" id="menu-next" aria-label="Next drinks">→</button>
+            </div>
+
+            <a class="text-link" href="#branches">Find a branch ↗</a>
+
+            <button class="btn btn-outline btn-sm" type="button" id="menu-all" aria-expanded="false">
+                See all drinks
+            </button>
+
+        </div>
+
+    </div>
+
+    <div class="menu-track" id="menu-track" tabindex="0" role="region" aria-label="Drinks">
+        <noscript><p class="empty">Turn on JavaScript to see our menu.</p></noscript>
+    </div>
+
+    <div class="order-band reveal">
+
+        <div>
+            <h3>Want it delivered?</h3>
+            <p>
+                Order your favourites through Foodpanda or Grab
+                and we'll have them on their way.
+            </p>
+        </div>
+
+        <button class="btn" type="button" data-order-open>
+            Order now ↗
+        </button>
+
+    </div>
+
+</section>
+
+<!-- OUR STORY -->
+<section class="story" id="story">
+
+    <div class="story-visual reveal">
+
+        <img
+            src="images/story/story1.jpg"
+            alt="Cozy coffee shop interior"
+        >
+
+    </div>
+
+    <div class="story-copy reveal">
+
+        <div class="eyebrow">
+            More than a coffee stop
+        </div>
+
+        <h2>
+            We believe in the beauty of
+            <em>slowing down.</em>
+        </h2>
+
+        <p>
+            WHY COFFEE was made for the in-between moments:
+            the first sip before a busy day, the catch-up
+            that turns into hours, and the quiet pause
+            you didn't know you needed.
+        </p>
+
+        <p>
+            We keep things warm, welcoming, and thoughtfully
+            brewed. Because sometimes, a good cup is all
+            the reason you need.
+        </p>
+
+        <div class="signature">
+            See you over coffee.
+        </div>
+
+    </div>
+
+</section>
+
+<!-- QUOTE SECTION -->
+<section class="quote">
+
+    <div class="eyebrow">
+        A small reminder
+    </div>
+
+    <blockquote>
+        "You don't always need a reason.
+        Sometimes, coffee is the reason."
+    </blockquote>
+
+    <cite>
+        — THE WHY COFFEE FEELING
+    </cite>
+
+</section>
+
+<!-- BRANCHES -->
+<section class="branches" id="branches">
+
+    <div class="section-head reveal">
+
+        <div>
+            <div class="eyebrow">Find a branch</div>
+
+            <h2>
+                Places to<br>
+                pause with us.
+            </h2>
+        </div>
+
+        <p>
+            Visit us in Cebu City or Lapu-Lapu City.
+            Same coffee, same warm welcome.
+        </p>
+
+    </div>
+
+    <div class="tools reveal">
+
+        <div class="chips" id="branch-chips" role="group" aria-label="Filter branches by city"></div>
+
+        <label class="search">
+            <span class="sr-only">Search branches</span>
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+            <input type="search" id="branch-search" placeholder="Search branch or landmark" autocomplete="off">
+        </label>
+
+    </div>
+
+    <div class="list-meta">
+        <p id="branch-count" aria-live="polite"></p>
+    </div>
+
+    <div class="branch-list" id="branch-list">
+        <noscript><p class="empty">Turn on JavaScript to see our branches.</p></noscript>
+    </div>
+
+</section>
+
+<!-- FAQ -->
+<section class="faq" id="faq">
+
+    <div class="faq-wrap">
+
+        <div class="faq-intro reveal">
+
+            <div class="eyebrow">Good to know</div>
+
+            <h2>
+                Frequently asked<br>
+                questions.
+            </h2>
+
+            <p>
+                Quick answers about our branches, ordering and delivery.
+                Can&rsquo;t find what you&rsquo;re looking for? Send us a message.
+            </p>
+
+            <a class="text-link" href="#inquiry">Ask us directly ↗</a>
+
+        </div>
+
+        <div class="faq-list reveal">
+
+            <div class="faq-item">
+                <h3>
+                    <button class="faq-q" type="button" id="faq-q1" aria-expanded="false" aria-controls="faq-a1">
+                        <span>What are your operating hours?</span>
+                        <span class="faq-icon" aria-hidden="true"></span>
+                    </button>
+                </h3>
+                <div class="faq-panel" id="faq-a1" role="region" aria-labelledby="faq-q1">
+                    <div class="faq-inner">
+                        <p>Our opening hours are <span class="placeholder">[Add your opening hours]</span>. Hours may differ from branch to branch and can change on holidays, so check each branch&rsquo;s details in the <a href="#branches">Find a branch</a> section for the latest.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <h3>
+                    <button class="faq-q" type="button" id="faq-q2" aria-expanded="false" aria-controls="faq-a2">
+                        <span>Where are your branches located?</span>
+                        <span class="faq-icon" aria-hidden="true"></span>
+                    </button>
+                </h3>
+                <div class="faq-panel" id="faq-a2" role="region" aria-labelledby="faq-q2">
+                    <div class="faq-inner">
+                        <p>We have branches in <span id="faq-branches">Cebu City (Bulacao, Escario and Urgello) and Lapu-Lapu City (Marina Mall and Mactan Newtown)</span>.<span id="faq-soon"></span> Open any branch in the <a href="#branches">Find a branch</a> section to see its address, hours and directions.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <h3>
+                    <button class="faq-q" type="button" id="faq-q3" aria-expanded="false" aria-controls="faq-a3">
+                        <span>Do you accept walk-in customers?</span>
+                        <span class="faq-icon" aria-hidden="true"></span>
+                    </button>
+                </h3>
+                <div class="faq-panel" id="faq-a3" role="region" aria-labelledby="faq-q3">
+                    <div class="faq-inner">
+                        <p>Yes, you&rsquo;re always welcome to drop by. Come as you are, stay for the feeling.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <h3>
+                    <button class="faq-q" type="button" id="faq-q4" aria-expanded="false" aria-controls="faq-a4">
+                        <span>How can I order online?</span>
+                        <span class="faq-icon" aria-hidden="true"></span>
+                    </button>
+                </h3>
+                <div class="faq-panel" id="faq-a4" role="region" aria-labelledby="faq-q4">
+                    <div class="faq-inner">
+                        <p>Tap any <a href="#menu" data-order-open>Order now</a> button on this page, then choose Foodpanda or GrabFood. You&rsquo;ll be taken to our menu on that app to place your order.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <h3>
+                    <button class="faq-q" type="button" id="faq-q5" aria-expanded="false" aria-controls="faq-a5">
+                        <span>Do you offer delivery services?</span>
+                        <span class="faq-icon" aria-hidden="true"></span>
+                    </button>
+                </h3>
+                <div class="faq-panel" id="faq-a5" role="region" aria-labelledby="faq-q5">
+                    <div class="faq-inner">
+                        <p>Yes, through Foodpanda and GrabFood. Delivery depends on whether your address is within the service area of the branch nearest you, and prices and fees on the apps may differ from the menu on this website.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <h3>
+                    <button class="faq-q" type="button" id="faq-q6" aria-expanded="false" aria-controls="faq-a6">
+                        <span>What payment methods do you accept?</span>
+                        <span class="faq-icon" aria-hidden="true"></span>
+                    </button>
+                </h3>
+                <div class="faq-panel" id="faq-a6" role="region" aria-labelledby="faq-q6">
+                    <div class="faq-inner">
+                        <p>At our branches, we accept <span class="placeholder">[Add the payment methods you accept]</span>. For online orders, the available payment options are shown at checkout in the Foodpanda or GrabFood app.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <h3>
+                    <button class="faq-q" type="button" id="faq-q7" aria-expanded="false" aria-controls="faq-a7">
+                        <span>How can I contact Why Coffee?</span>
+                        <span class="faq-icon" aria-hidden="true"></span>
+                    </button>
+                </h3>
+                <div class="faq-panel" id="faq-a7" role="region" aria-labelledby="faq-q7">
+                    <div class="faq-inner">
+                        <p>Send us a message using the <a href="#inquiry">inquiry form</a> below, or message us on <a href="https://www.facebook.com/whycoffeeofficial" target="_blank" rel="noopener">Facebook</a>. You can also call us at <span class="placeholder">[Add your contact number]</span>.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CUSTOMER INQUIRY -->
+<section class="inquiry" id="inquiry">
+
+    <div class="inquiry-wrap">
+
+        <div class="inquiry-copy reveal">
+
+            <div class="eyebrow">Customer inquiries</div>
+
+            <h2>
+                Have a question?<br>
+                We&rsquo;d love to hear<br>
+                from you.
+            </h2>
+
+            <p>
+                Questions about our drinks, branches or online orders?
+                Send us a message and the Why Coffee team will get back to you.
+            </p>
+
+            <a class="text-link" href="https://www.facebook.com/whycoffeeofficial" target="_blank" rel="noopener">Or message us on Facebook ↗</a>
+
+        </div>
+
+        <div class="inquiry-card reveal">
+
+            <!-- Netlify Forms: Netlify finds this form when the site is deployed.
+                 Keep the form name, the hidden form-name input and every field's
+                 name="" exactly as they are, or submissions will not be received. -->
+            <form id="inquiry-form" name="inquiry" method="POST" action="/thank-you.html"
+                  data-netlify="true" netlify-honeypot="bot-field">
+
+                <input type="hidden" name="form-name" value="inquiry">
+                <input type="hidden" name="subject" value="New Why Coffee inquiry">
+
+                <p hidden>
+                    <label>Don&rsquo;t fill this out if you&rsquo;re human: <input name="bot-field" tabindex="-1" autocomplete="off"></label>
+                </p>
+
+                <div class="form-alert" id="inquiry-error" role="alert" tabindex="-1" hidden>
+                    Sorry, we couldn&rsquo;t send your message just now. Please check your connection and try again.
+                    If it keeps happening, message us on <a href="https://www.facebook.com/whycoffeeofficial" target="_blank" rel="noopener">Facebook</a>.
+                </div>
+
+                <div class="field">
+                    <label for="inq-name">Full name</label>
+                    <input type="text" id="inq-name" name="name" autocomplete="name" required aria-describedby="inq-name-error">
+                    <p class="field-error" id="inq-name-error"></p>
+                </div>
+
+                <div class="field">
+                    <label for="inq-email">Email address</label>
+                    <input type="email" id="inq-email" name="email" autocomplete="email" inputmode="email" required aria-describedby="inq-email-error">
+                    <p class="field-error" id="inq-email-error"></p>
+                </div>
+
+                <div class="field">
+                    <label for="inq-branch">Branch</label>
+                    <select id="inq-branch" name="branch">
+                        <option value="General Inquiry / All Branches">General Inquiry / All Branches</option>
+                        <option value="Bulacao (Cebu City)">Bulacao (Cebu City)</option>
+                        <option value="Escario (Cebu City)">Escario (Cebu City)</option>
+                        <option value="Marina Mall (Lapu-Lapu City)">Marina Mall (Lapu-Lapu City)</option>
+                        <option value="Mactan Newtown (Lapu-Lapu City)">Mactan Newtown (Lapu-Lapu City)</option>
+                        <option value="Urgello (Cebu City)">Urgello (Cebu City)</option>
+                    </select>
+                </div>
+
+                <div class="field">
+                    <label for="inq-type">Inquiry type</label>
+                    <select id="inq-type" name="inquiry-type" required aria-describedby="inq-type-error">
+                        <option value="" selected disabled>Select an inquiry type</option>
+                        <option value="General Question">General Question</option>
+                        <option value="Product Inquiry">Product Inquiry</option>
+                        <option value="Branch Information">Branch Information</option>
+                        <option value="Online Ordering">Online Ordering</option>
+                        <option value="Feedback or Suggestions">Feedback or Suggestions</option>
+                        <option value="Other">Other</option>
+                    </select>
+                    <p class="field-error" id="inq-type-error"></p>
+                </div>
+
+                <div class="field">
+                    <label for="inq-message">Message</label>
+                    <textarea id="inq-message" name="message" rows="5" maxlength="2000" required aria-describedby="inq-message-error"></textarea>
+                    <p class="field-error" id="inq-message-error"></p>
+                </div>
+
+                <button class="btn" type="submit" id="inquiry-submit">
+                    <span class="spinner" hidden></span>
+                    <span class="btn-label">Send message ↗</span>
+                </button>
+
+            </form>
+
+            <div class="inquiry-success" id="inquiry-success" role="status" tabindex="-1" hidden>
+                <span class="success-mark" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+                </span>
+                <h3>Thank you<span id="inquiry-thanks-name"></span>!</h3>
+                <p>
+                    Your message has been sent. We&rsquo;ll reply to
+                    <strong id="inquiry-thanks-email"></strong> as soon as we can.
+                </p>
+                <button class="btn btn-outline" type="button" id="inquiry-again">Send another message</button>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CONTACT SECTION -->
+<section class="visit" id="visit">
+
+    <div class="reveal">
+
+        <div class="eyebrow">
+            Your table is waiting
+        </div>
+
+        <h2>
+            Make room for a little good.
+        </h2>
+
+        <p>
+            Drop by for your everyday coffee,
+            bring a friend, or take a moment for yourself.
+            We'd love to have you.
+        </p>
+
+    </div>
+
+    <div class="visit-card reveal">
+
+        <h3>Come say hello.</h3>
+
+        <div class="detail">
+            <span>Location</span>
+            <strong>Add your shop address</strong>
+        </div>
+
+        <div class="detail">
+            <span>Opening hours</span>
+            <strong>Add your schedule</strong>
+        </div>
+
+        <div class="detail">
+            <span>For inquiries</span>
+            <strong>Add your contact number</strong>
+        </div>
+
+        <a
+            class="btn"
+            href="mailto:hello@whycoffee.com"
+        >
+            Get in touch ↗
+        </a>
+
+    </div>
+
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+
+    <div>
+        <img class="footer-mark" src="images/logo.png" alt="" width="44" height="44">
+        <div class="footer-logo">
+            Whycoffee
+        </div>
+
+        <p>
+            GOOD COFFEE. GOOD REASONS. EVERY DAY.
+        </p>
+    </div>
+
+    <a href="#home">
+        Back to the top ↑
+    </a>
+
+    <div class="footer-end">
+
+        <div class="footer-social">
+
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer"
+               aria-label="Whycoffee on Instagram" title="Instagram">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="3.5" y="3.5" width="17" height="17" rx="5"/>
+                    <circle cx="12" cy="12" r="4"/>
+                    <circle cx="17.3" cy="6.7" r=".7" fill="currentColor"/>
+                </svg>
+            </a>
+
+            <a href="https://www.facebook.com/whycoffeeofficial" target="_blank" rel="noopener noreferrer"
+               aria-label="Whycoffee on Facebook" title="Facebook">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M14 21v-8h2.7l.5-3.3H14V7.6c0-.9.4-1.6 1.7-1.6h1.6V3.1c-.3 0-1.3-.1-2.3-.1-2.5 0-4 1.5-4 4.2v2.5H8.3V13H11v8z"/>
+                </svg>
+            </a>
+
+        </div>
+
+        <p>
+            © 2026 WHY COFFEE
+        </p>
+
+    </div>
+
+</footer>
+
+<!-- ORDER ONLINE -->
+<div class="order-bar">
+    <button class="btn" type="button" data-order-open>Order now ↗</button>
+</div>
+
+<dialog class="order-dialog" id="order-dialog" aria-labelledby="order-title">
+    <div class="order-box">
+
+        <button class="order-close" type="button" id="order-close" aria-label="Close">×</button>
+
+        <div class="eyebrow">Order online</div>
+
+        <h3 id="order-title">Where would you like to order?</h3>
+
+        <p>
+            Pick your app. You'll go straight to the Whycoffee
+            menu to place your order for delivery.
+        </p>
+
+        <a class="order-option" data-platform="foodpanda" target="_blank" rel="noopener">
+            <span class="left">
+                <span class="order-dot" style="background:#d70f64"></span>
+                <span>Foodpanda<small data-status>Opens in a new tab</small></span>
+            </span>
+            <span aria-hidden="true">↗</span>
+        </a>
+
+        <a class="order-option" data-platform="grab" target="_blank" rel="noopener">
+            <span class="left">
+                <span class="order-dot" style="background:#00b14f"></span>
+                <span>GrabFood<small data-status>Opens in a new tab</small></span>
+            </span>
+            <span aria-hidden="true">↗</span>
+        </a>
+
+        <p class="order-note">
+            Delivery is available within our service area.
+            Prices and fees on the apps may differ from the menu here.
+        </p>
+
+    </div>
+</dialog>
+
+<!-- DRINK POPUP -->
+<dialog class="drink-dialog" id="drink-dialog" aria-labelledby="drink-title">
+
+    <button class="dialog-close" type="button" data-close aria-label="Close">×</button>
+
+    <div class="dialog-scroll">
+        <div class="drink-box">
+
+            <div class="drink-media" id="drink-media"></div>
+
+            <div class="drink-info">
+
+                <span class="menu-cat" id="drink-cat"></span>
+
+                <h3 id="drink-title"></h3>
+
+                <p class="drink-desc" id="drink-desc"></p>
+
+                <div class="drink-option" id="drink-option-wrap" hidden>
+                    <label for="drink-option">Choose your option</label>
+                    <select id="drink-option"></select>
+                </div>
+
+                <p class="drink-price" id="drink-price"></p>
+
+                <p class="drink-note">Ask your branch for current availability.</p>
+
+                <button class="btn" type="button" id="drink-find">
+                    Find nearest branch ↗
+                </button>
+
+            </div>
+
+        </div>
+    </div>
+
+</dialog>
+
+<!-- BRANCH DETAILS POPUP -->
+<dialog class="branch-dialog" id="branch-dialog" aria-label="Branch details">
+
+    <button class="dialog-close" type="button" data-close aria-label="Close">×</button>
+
+    <div class="dialog-scroll">
+        <div class="branch-detail" id="branch-detail"></div>
+    </div>
+
+</dialog>
+
+<!-- JAVASCRIPT ANIMATIONS -->
+<script src="js/data.js" defer></script>
+<script src="js/main.js" defer></script>
+
+</body>
+</html>
