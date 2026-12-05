@@ -2179,14 +2179,6 @@ button:focus-visible {
         margin: 0 12px 0 auto;
     }
 
-    .order-bar {
-        display: block;
-    }
-
-    footer {
-        padding-bottom: calc(40px + 76px);
-    }
-
     .order-band {
         flex-direction: column;
         align-items: flex-start;
@@ -2382,6 +2374,42 @@ button:focus-visible {
 @media(max-width: 800px) {
     .footer-end {
         align-items: flex-start;
+    }
+}
+
+/* The sticky "Order now" bar is for phones only. On iPad (tablet) screens the
+   Order now buttons in the top bar and the hero are enough. */
+@media(max-width: 600px) {
+    .order-bar {
+        display: block;
+    }
+
+    footer {
+        padding-bottom: calc(40px + 76px);
+    }
+}
+
+/* Desktop only (wider than an iPad Pro): give the hero photos more room so there
+   is less empty space in the middle of the hero. */
+@media(min-width: 1025px) {
+    .hero {
+        grid-template-columns: .95fr 1.05fr;
+    }
+
+    .hero-art {
+        height: 570px;
+    }
+
+    .sun {
+        width: min(36vw, 470px);
+        right: 6%;
+        top: 4%;
+    }
+
+    .hero-photo {
+        width: 90%;
+        height: 88%;
+        right: 3.5%;
     }
 }
 
